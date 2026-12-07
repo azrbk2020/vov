@@ -7,6 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: /vov/
     plugins: [
       react(),
       tailwindcss(),
@@ -15,7 +16,7 @@ export default defineConfig(() => {
         manifestFilename: 'manifest.json',
         includeAssets: ['apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'],
         manifest: {
-          id: '/',
+          id: '/vov/',
           name: 'Великая Отечественная война — курс и тренажёр ЕГЭ 2027',
           short_name: 'ВОВ ЕГЭ 2027',
           description: 'Образовательная система по истории Великой Отечественной войны для подготовки к ЕГЭ 2027: курс, справочники, хронология, тесты и повторение.',
@@ -24,8 +25,8 @@ export default defineConfig(() => {
           display: 'standalone',
           orientation: 'any',
           lang: 'ru',
-          start_url: '/',
-          scope: '/',
+          start_url: '/vov/',
+          scope: '/vov/',
           icons: [
             {
               src: '/icons/icon-192.png',
